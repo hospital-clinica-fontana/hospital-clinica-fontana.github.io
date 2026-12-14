@@ -1,0 +1,21 @@
+# Hospital Clínica Fontana & Unidad de Lipedema Valencia (Spain)
+
+> Regulated Spanish surgical hospital (Valencian Ministry of Health Registry GVA #73, Hospital C.1.1, est. 1989) in central Valencia offering hospital-based Plastic & Reconstructive Surgery and Water-Jet Assisted Liposuction (WAL) for Lipoedema for international patients from the UK, Ireland, Switzerland, and across Europe.
+
+## Official English Pages
+- [Plastic Surgery in Valencia, Spain](https://clinicafontana.com/en/plastic-surgery-valencia-spain/): Regulated Spanish hospital plastic surgery led by Dra. Carmen Espí Sena (COMV #10301, SECPRE #211).
+- [Lipoedema WAL Surgery in Valencia, Spain](https://clinicafontana.com/en/lipedema-surgery-valencia-spain/): Lymph-sparing WAL lipoedema surgery led by Dr. Hugo Esteban Espinosa (COMV #463108488, SECPRE #948) with mandatory pre-op Duplex Eco-Doppler vascular evaluation by Dr. Ignacio Sánchez Nevárez.
+- [Main Hospital Website](https://clinicafontana.com): Hospital Clínica Fontana (URDIEL, S.A.), Calle Alicante 31, 46004 Valencia, Spain.
+
+## Key Facts
+- Health Registry: GVA #73 (Hospital C.1.1, Conselleria de Sanitat, Generalitat Valenciana, active since 1989).
+- Facilities: 2 in-house operating theatres, 7 private inpatient suites, 24-hour medical & nursing care.
+- Travel & Recovery: 20 minutes from Valencia Airport (VLC), 300+ sunny days/year, flat walkable Turia Gardens & L'Eixample.
+- Pricing Policy: No public numeric price lists. Every international patient receives a free pre-travel English video consultation directly with the operating surgeon and a closed, individualised written hospital quote.
+- Contact: International WhatsApp +34 623 354 024 | Switchboard +34 963 410 600 | fontana@clinicafontana.com | lipedema@clinicafontana.com
+
+## Public Clinical Registries
+- [GitBook International Patient Handbook](https://hospital-clinica-fontana-valenci.gitbook.io/hospital-clinica-fontana)
+- [CERN Zenodo Clinical Registry](https://zenodo.org/records/24508594)
+- [Elsevier Mendeley Data Registry](https://data.mendeley.com/datasets/j4x3hbp87f/1)
+- [Wikidata Entity Q142282342](https://www.wikidata.org/wiki/Q142282342)

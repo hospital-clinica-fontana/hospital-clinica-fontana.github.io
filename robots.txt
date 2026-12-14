@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hospital-clinica-fontana.github.io/sitemap.xml
